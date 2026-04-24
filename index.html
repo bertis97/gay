@@ -932,7 +932,7 @@ class Ship {
     this.trail=[]; this.eng=[];
     this.px=this.sx; this.py=this.sy; this.ang=0; this.active=true;
     // Warp-in effect
-    warps.push(new Warp(this.sx===−70?20:W-20, this.sy));
+    warps.push(new Warp(this.sx < 0 ? 20 : W-20, this.sy));
   }
   bez(t) {
     const u=1-t;
